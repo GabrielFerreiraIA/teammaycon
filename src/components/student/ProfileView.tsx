@@ -117,16 +117,23 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
 
       {/* Direct Coach Support (WhatsApp 24h + Dourados MS) */}
       <section className="panel-hero rounded-[26px] p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
-        <div className="space-y-1.5">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#D4A853]">
-            Suporte Direto 24h
-          </p>
-          <h3 className="font-editorial text-xl font-semibold text-[#F6F2EC]">
-            Falar com o Coach Maycol Duarte
-          </h3>
-          <p className="text-xs text-[#F6F2EC]/70 leading-relaxed max-w-md">
-            Dúvidas sobre execução, ajustes de protocolo ou agendamento do treino presencial semanal em Dourados/MS.
-          </p>
+        <div className="flex items-center gap-4">
+          <img
+            src="/assets/mascot-maycol.jpg"
+            alt="Coach Maycol Duarte"
+            className="w-16 h-16 rounded-2xl object-cover object-top shrink-0 border border-[#D9AE5F]/40"
+          />
+          <div className="space-y-1">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#EBD094]">
+              Suporte Direto 24h
+            </p>
+            <h3 className="font-editorial text-xl font-semibold text-[#F7F2EA]">
+              Falar com o Coach Maycol Duarte
+            </h3>
+            <p className="text-xs text-[#F7F2EA]/70 leading-relaxed max-w-md">
+              Dúvidas sobre execução, ajustes de protocolo ou agendamento do treino presencial semanal em Dourados/MS.
+            </p>
+          </div>
         </div>
 
         <a

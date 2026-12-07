@@ -1,0 +1,18 @@
+{
+  "name": "Maycol Duarte Team",
+  "short_name": "Maycol Team",
+  "description": "Consultoria de Alta Performance — Treino, Dieta e Evolução",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090706",
+  "theme_color": "#090706",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/maycol-crest.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
