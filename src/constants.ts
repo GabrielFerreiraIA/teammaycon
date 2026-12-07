@@ -1,0 +1,22 @@
+// Vídeos demonstrativos preservados do projeto original + catálogo Maycol Duarte Team
+export const PRESERVED_EXERCISE_VIDEOS: Record<string, string> = {
+  'Aquecimento / Mobilidade Superiores': 'https://www.youtube.com/embed/M8goKw7_-tU',
+  'Aquecimento / Mobilidade Inferiores': 'https://www.youtube.com/embed/sBJK1MU1JGg',
+  'Agachamento Sumô com Halteres': 'https://www.youtube.com/embed/Rg25JFpGLGg',
+  'Búlgaro com Halteres': 'https://www.youtube.com/embed/oM4dQnw2r44',
+  Stiff: 'https://www.youtube.com/embed/tEksXMG96lA',
+  'Mesa Flexora': 'https://www.youtube.com/embed/0puAmlxM_i8',
+  'Elevação Pélvica Máquina': 'https://www.youtube.com/embed/tngY5FrF5MQ',
+  'Cadeira Abdutora': 'https://www.youtube.com/embed/Rg25JFpGLGg',
+  'Cadeira Extensora': 'https://www.youtube.com/embed/I_s_nJzuIt0',
+  'Agachamento Hack (Rack)': 'https://www.youtube.com/embed/rRts63f3lpg',
+  'Leg Press 45°': 'https://www.youtube.com/embed/dqqu74zI9RE',
+  'Cadeira Flexora': 'https://www.youtube.com/embed/oM4dQnw2r44',
+  'Glúteo Coice no Cabo': 'https://www.youtube.com/embed/gYsf4QlZTT8',
+  'Panturrilha em Pé Máquina': 'https://www.youtube.com/embed/SsNlVHY15Xs',
+  'Supino com Halteres': 'https://www.youtube.com/embed/XwT-yKjAcvI',
+  'Desenvolvimento com Halteres': 'https://www.youtube.com/embed/W9YyGiSkmQI',
+  'Puxada Aberta Frente Pronada': 'https://www.youtube.com/embed/2rXo5RgfUwk',
+  'Remada Baixa': 'https://www.youtube.com/embed/KuQ1dIEfDIk',
+  'Abdômen Infra (Elevação de Pernas)': 'https://www.youtube.com/embed/dL8YAQLmKDY',
+};

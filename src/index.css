@@ -1,0 +1,357 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-editorial: "Cinzel", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* ==========================================================================
+   MAYCOL DUARTE TEAM — 10X LUXURY HARMONIC PALETTE & APPLE LIQUID GLASS
+   Zero discordant neon/mint green or harsh cyan. Every status & metric token
+   belongs to the same curated tonal family per theme.
+   ========================================================================== */
+
+:root,
+[data-theme="bronze"] {
+  --bg-canvas: #090706;
+  --bg-surface: #14100d;
+  --bg-surface-2: #1c1613;
+  --bg-elevated: #271f1a;
+  --bg-hero-from: #241913;
+  --bg-hero-to: #0d0a08;
+
+  --text-primary: #f7f2ea;
+  --text-secondary: #bfb2a3;
+  --text-muted: #8a7b6d;
+  --text-on-accent: #120d09;
+
+  /* Protagonist Brand Gold & Warm Bronze Synergy */
+  --accent: #d9ae5f;
+  --accent-strong: #f0ce8a;
+  --accent-deep: #9c7234;
+  --accent-soft: rgba(217, 174, 95, 0.14);
+  --accent-border: rgba(217, 174, 95, 0.36);
+
+  /* Harmonious Semantic Tokens (ZERO clashing green/blue) */
+  --status-ok: #ebd094;
+  --status-ok-soft: rgba(235, 208, 148, 0.14);
+  --status-ok-border: rgba(235, 208, 148, 0.34);
+  --status-warn: #d4924c;
+  --status-warn-soft: rgba(212, 146, 76, 0.15);
+  --status-danger: #c85a4b;
+  --status-danger-soft: rgba(200, 90, 75, 0.15);
+  --metric-water: #d4c6b6;
+
+  --border-subtle: rgba(247, 242, 234, 0.08);
+  --border-strong: rgba(247, 242, 234, 0.17);
+  --specular-top: inset 0 1px 0 rgba(255, 246, 232, 0.11);
+  --shadow-panel: 0 20px 46px -20px rgba(0, 0, 0, 0.78);
+
+  /* True Apple Liquid Glass Material Tokens */
+  --glass-bg: linear-gradient(
+    180deg,
+    rgba(38, 30, 25, 0.66) 0%,
+    rgba(19, 15, 12, 0.78) 100%
+  );
+  --glass-pill-bg: linear-gradient(
+    180deg,
+    rgba(240, 206, 138, 0.24) 0%,
+    rgba(217, 174, 95, 0.12) 100%
+  );
+  --glass-border: rgba(255, 244, 224, 0.2);
+  --glass-refraction: inset 0 1px 1px rgba(255, 248, 235, 0.34),
+    inset 0 -1px 1px rgba(217, 174, 95, 0.12),
+    0 20px 48px -12px rgba(0, 0, 0, 0.85);
+  --glass-opaque-fallback: #17120f;
+
+  --ambient-glow: radial-gradient(ellipse 75% 48% at 50% -12%, rgba(217, 174, 95, 0.13), transparent 65%),
+    radial-gradient(ellipse 50% 40% at 100% 100%, rgba(156, 114, 52, 0.09), transparent 60%);
+}
+
+[data-theme="noir"] {
+  --bg-canvas: #070709;
+  --bg-surface: #111114;
+  --bg-surface-2: #19191e;
+  --bg-elevated: #23232a;
+  --bg-hero-from: #1b1b20;
+  --bg-hero-to: #0a0a0d;
+
+  --text-primary: #fafafa;
+  --text-secondary: #adadb8;
+  --text-muted: #767682;
+  --text-on-accent: #09090b;
+
+  --accent: #f4f4f6;
+  --accent-strong: #ffffff;
+  --accent-deep: #a1a1aa;
+  --accent-soft: rgba(255, 255, 255, 0.11);
+  --accent-border: rgba(255, 255, 255, 0.3);
+
+  /* Pure Editorial Monochrome Semantics */
+  --status-ok: #ffffff;
+  --status-ok-soft: rgba(255, 255, 255, 0.13);
+  --status-ok-border: rgba(255, 255, 255, 0.32);
+  --status-warn: #d4d4d8;
+  --status-warn-soft: rgba(212, 212, 216, 0.14);
+  --status-danger: #d96b6b;
+  --status-danger-soft: rgba(217, 107, 107, 0.14);
+  --metric-water: #c8c8d2;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --specular-top: inset 0 1px 0 rgba(255, 255, 255, 0.13);
+  --shadow-panel: 0 20px 46px -20px rgba(0, 0, 0, 0.84);
+
+  --glass-bg: linear-gradient(
+    180deg,
+    rgba(34, 34, 40, 0.64) 0%,
+    rgba(16, 16, 20, 0.78) 100%
+  );
+  --glass-pill-bg: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(255, 255, 255, 0.09) 100%
+  );
+  --glass-border: rgba(255, 255, 255, 0.22);
+  --glass-refraction: inset 0 1px 1px rgba(255, 255, 255, 0.36),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.08),
+    0 20px 48px -12px rgba(0, 0, 0, 0.88);
+  --glass-opaque-fallback: #141418;
+
+  --ambient-glow: radial-gradient(ellipse 68% 44% at 50% -10%, rgba(255, 255, 255, 0.07), transparent 65%),
+    radial-gradient(ellipse 45% 35% at 100% 100%, rgba(161, 161, 170, 0.05), transparent 60%);
+}
+
+[data-theme="ivory"] {
+  --bg-canvas: #f4efe8;
+  --bg-surface: #ffffff;
+  --bg-surface-2: #f9f6f1;
+  --bg-elevated: #ece5dc;
+  --bg-hero-from: #221813;
+  --bg-hero-to: #110c09;
+
+  --text-primary: #1a1410;
+  --text-secondary: #5e5147;
+  --text-muted: #86786c;
+  --text-on-accent: #ffffff;
+
+  --accent: #7a4e24;
+  --accent-strong: #5d3817;
+  --accent-deep: #b07d44;
+  --accent-soft: rgba(122, 78, 36, 0.11);
+  --accent-border: rgba(122, 78, 36, 0.3);
+
+  --status-ok: #6f4520;
+  --status-ok-soft: rgba(111, 69, 32, 0.12);
+  --status-ok-border: rgba(111, 69, 32, 0.28);
+  --status-warn: #a66920;
+  --status-warn-soft: rgba(166, 105, 32, 0.12);
+  --status-danger: #b54236;
+  --status-danger-soft: rgba(181, 66, 54, 0.11);
+  --metric-water: #786a5e;
+
+  --border-subtle: rgba(26, 20, 16, 0.09);
+  --border-strong: rgba(26, 20, 16, 0.18);
+  --specular-top: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --shadow-panel: 0 14px 36px -16px rgba(26, 20, 16, 0.13);
+
+  --glass-bg: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(244, 239, 232, 0.84) 100%
+  );
+  --glass-pill-bg: linear-gradient(
+    180deg,
+    rgba(122, 78, 36, 0.18) 0%,
+    rgba(122, 78, 36, 0.08) 100%
+  );
+  --glass-border: rgba(26, 20, 16, 0.14);
+  --glass-refraction: inset 0 1px 1px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 1px rgba(122, 78, 36, 0.08),
+    0 18px 40px -14px rgba(26, 20, 16, 0.22);
+  --glass-opaque-fallback: #ffffff;
+
+  --ambient-glow: radial-gradient(ellipse 68% 42% at 50% -10%, rgba(176, 125, 68, 0.11), transparent 65%);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--bg-canvas);
+    background-image: var(--ambient-glow);
+    background-attachment: fixed;
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--text-on-accent);
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
+  }
+}
+
+/* Bespoke Surface System */
+.panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--specular-top), var(--shadow-panel);
+}
+
+.panel-subtle {
+  background-color: var(--bg-surface-2);
+  border: 1px solid var(--border-subtle);
+}
+
+.panel-hero {
+  background: linear-gradient(150deg, var(--bg-hero-from) 0%, var(--bg-hero-to) 100%);
+  border: 1px solid var(--accent-border);
+  box-shadow: inset 0 1px 0 rgba(255, 246, 228, 0.16), 0 28px 60px -22px rgba(0, 0, 0, 0.78);
+  color: #f7f2ea;
+}
+
+/* ==========================================================================
+   TRUE APPLE LIQUID GLASS MATERIAL (Dock, Floating Controls & Glass Pills)
+   ========================================================================== */
+.liquid-glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(28px) saturate(195%) brightness(1.06);
+  -webkit-backdrop-filter: blur(28px) saturate(195%) brightness(1.06);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-refraction);
+}
+
+.liquid-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.18) 0%,
+    rgba(255, 255, 255, 0.03) 36%,
+    transparent 62%,
+    rgba(255, 255, 255, 0.06) 100%
+  );
+  opacity: 0.75;
+}
+
+.liquid-glass-lens {
+  background: var(--glass-pill-bg);
+  border: 1px solid var(--accent-border);
+  box-shadow: inset 0 1px 1px rgba(255, 250, 238, 0.35),
+    0 6px 18px -6px rgba(0, 0, 0, 0.45);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .liquid-glass {
+    background: var(--glass-opaque-fallback);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+/* Official Logo Optical Blend (Pure black PNG -> transparent in dark & light themes) */
+.logo-optical {
+  mix-blend-mode: screen;
+}
+[data-theme="ivory"] .logo-optical {
+  filter: invert(1) contrast(1.15);
+  mix-blend-mode: multiply;
+}
+/* Force screen blend inside dark hero cards even when page is ivory */
+.panel-hero .logo-optical {
+  filter: none;
+  mix-blend-mode: screen;
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Precision Bar Shimmer */
+@keyframes bar-sheen {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+.bar-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.32) 50%,
+    transparent 100%
+  );
+  animation: bar-sheen 3.2s cubic-bezier(0.25, 0.8, 0.25, 1) infinite;
+}
+
+@keyframes mascot-breathe {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+.animate-mascot {
+  animation: mascot-breathe 3.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
